@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "dev.tien.sudoku.app-mergeDebugResources-35:/values-night-v27/values-night-v27.xml",
+            "map": [
+                {
+                    "source": "/home/tien/sudoku-android/app/src/main/res/values-night-v27/themes.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "410"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "8",
+                        "endColumns": "12",
+                        "endOffsets": "449"
+                    }
+                }
+            ]
+        }
+    ]
+}

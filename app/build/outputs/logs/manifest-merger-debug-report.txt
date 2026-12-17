@@ -1,0 +1,395 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:1:1-18:12
+INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:1:1-18:12
+INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:1:1-18:12
+INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:1:1-18:12
+MERGED from [androidx.navigation:navigation-runtime-android:2.10.2] /home/tien/.gradle/caches/9.7.0/transforms/9b0becb5421b0c03d06218b6f28072e6/transformed/navigation-runtime/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-android:2.10.2] /home/tien/.gradle/caches/9.7.0/transforms/d6ebcd38bdc9fd4ffaa2ae479595493c/transformed/navigation-common/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-compose-android:2.10.2] /home/tien/.gradle/caches/9.7.0/transforms/4074c2e74592d4c409f20cb583591709/transformed/navigation-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/9a5f3d485d66333f561632e2dbb87361/transformed/material-ripple/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/c4b47ee6155af24ba49b124c011af033/transformed/foundation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/ca8435c5ea34377bec69d63e5511761b/transformed/foundation-layout/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/6d4b7b6263658d0d1e49d4814fd0e7c9/transformed/animation-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/92a30a1bbcad9542e5a8f051f811c9f4/transformed/animation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/871099fae3b604767a7d1a4c3fe4f61e/transformed/ui-tooling-data/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/2cc1c41b1bf38f7784826c64ac8939ab/transformed/ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/bb0af5510d22da4d78ef822ac1b2de13/transformed/ui-graphics/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/eed8da30c3fe577ccf7e65b381b60a68/transformed/ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/dac704980c6c2c69757d9316016378f6/transformed/ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/0ce2af3aeb2d2a57e4c639738cc0ae2b/transformed/ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/9db1fb9650878819496a35f1f9498d68/transformed/ui-tooling-preview/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/d415dc4f06010af6eee836f693f5ae75/transformed/ui-tooling/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/280d2e954813ec387fbfda342a357460/transformed/material3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.1.2] /home/tien/.gradle/caches/9.7.0/transforms/d55b28ec3c8fd568be2cebda69236415/transformed/navigationevent/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.1.2] /home/tien/.gradle/caches/9.7.0/transforms/1fcfbecae579cdb02e31509e20a56509/transformed/navigationevent-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/fdc27e5f12441ed14094671a967ff1af/transformed/runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/21cf956176231286bbbacd278b32b720/transformed/runtime-retain/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.13.0] /home/tien/.gradle/caches/9.7.0/transforms/edc92271c52c285072de896e61fdb22e/transformed/activity-ktx-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/7ec582990baf5adc168cdd19cf321a93/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/43e1ca30daa86298dab03048c9551ad5/transformed/core-ktx-1.18.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/25bad334f85283eaba0dd0d545cb03fa/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window-core-android:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/520f4f02c14645eaef7e967acd5e100c/transformed/window-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/tien/.gradle/caches/9.7.0/transforms/603e2b03d5d1d86ab48e3224ae17b9e7/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/29ec0ce1d3fa811c3667ec3d1e1ea770/transformed/lifecycle-livedata-core-2.11.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/545bb5685ba3909815378edb9a72446e/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/578bd43332a9c65d0b08242690215989/transformed/lifecycle-runtime/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/b79823afbf052dd3a14068311645924f/transformed/lifecycle-viewmodel/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/d4edbbb3ca3df58091d19558dd67ad61/transformed/lifecycle-viewmodel-ktx-2.11.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/bd258ec454d3169bc2ef0dd1a3cf8140/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-android:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/d65e7ab3f5add966fb558e1cf84b4e71/transformed/savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/f09466f5c6cb1862d25996739d585cfa/transformed/savedstate-ktx-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/7d2f42773a295ef8f2488a5c56981fa0/transformed/savedstate-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/a89891268ef1be5f3608f93e2d1d22ed/transformed/runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/867889ad1558366e02e16d0bd22de22e/transformed/runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/066a9b99692c74659d70fdbeca29023b/transformed/lifecycle-runtime-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/6289837c851b3f4d3831594719825c40/transformed/lifecycle-viewmodel-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/86ba2c3a0fc211ce39fe395c9fcea782/transformed/ui/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.activity:activity:1.13.0] /home/tien/.gradle/caches/9.7.0/transforms/ca48770baf47feefc81fc4f7ba1d5fdb/transformed/activity-1.13.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.13.0] /home/tien/.gradle/caches/9.7.0/transforms/29ea1a01a7bcf23f80cb2818d8c08809/transformed/activity-compose-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/4f7241e61c87beedcc58840fb74a8dd2/transformed/room-ktx-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/d997f60192c2f1d5fc9ee4703792b500/transformed/datastore-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/8491b4edbe8c1050615fa4ca4376a95a/transformed/datastore-preferences-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/eb8378fe89e81c3833ace99a1b8ae0a6/transformed/datastore/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/c558dae462aaa0060607081bc68f4991/transformed/datastore-preferences/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/781554241a9d20196de252007f492451/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing-android:2.0.1] /home/tien/.gradle/caches/9.7.0/transforms/ddfdf9183e9a3f4e0e5be5db09f6153a/transformed/tracing/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/08382a07de1dde495904af06799d2515/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/f7ee86a81cfeda96342b6b641a6ea1fd/transformed/annotation-experimental-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /home/tien/.gradle/caches/9.7.0/transforms/d7c108aea1525961cab4b053741b414b/transformed/sqlite-framework/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /home/tien/.gradle/caches/9.7.0/transforms/60bd421fe9fe610b035ecfb7de8f45dc/transformed/sqlite/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/tien/.gradle/caches/9.7.0/transforms/0a6d9781257c1f974baef97667b037e7/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/58edd4b4785a8d6911a88eb31aeccaa8/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/4eb6b9bd4671bef9c154aac2ad73b628/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+	package
+		INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:1:11-69
+application
+ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:2:5-17:19
+INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:2:5-17:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/d415dc4f06010af6eee836f693f5ae75/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/d415dc4f06010af6eee836f693f5ae75/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/781554241a9d20196de252007f492451/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/781554241a9d20196de252007f492451/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/4eb6b9bd4671bef9c154aac2ad73b628/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/4eb6b9bd4671bef9c154aac2ad73b628/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:7:9-35
+	android:label
+		ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:6:9-41
+	android:icon
+		ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:5:9-47
+	android:allowBackup
+		ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:4:9-35
+	android:theme
+		ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:8:9-44
+	android:name
+		ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:3:9-42
+activity#dev.tien.sudoku.MainActivity
+ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:9:9-16:20
+	android:exported
+		ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:11:13-36
+	android:name
+		ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:10:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:12:13-15:29
+action#android.intent.action.MAIN
+ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:13:17-69
+	android:name
+		ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:13:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:14:17-77
+	android:name
+		ADDED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml:14:27-74
+uses-sdk
+INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml
+INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-runtime-android:2.10.2] /home/tien/.gradle/caches/9.7.0/transforms/9b0becb5421b0c03d06218b6f28072e6/transformed/navigation-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.10.2] /home/tien/.gradle/caches/9.7.0/transforms/9b0becb5421b0c03d06218b6f28072e6/transformed/navigation-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.10.2] /home/tien/.gradle/caches/9.7.0/transforms/d6ebcd38bdc9fd4ffaa2ae479595493c/transformed/navigation-common/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.10.2] /home/tien/.gradle/caches/9.7.0/transforms/d6ebcd38bdc9fd4ffaa2ae479595493c/transformed/navigation-common/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.10.2] /home/tien/.gradle/caches/9.7.0/transforms/4074c2e74592d4c409f20cb583591709/transformed/navigation-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.10.2] /home/tien/.gradle/caches/9.7.0/transforms/4074c2e74592d4c409f20cb583591709/transformed/navigation-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/9a5f3d485d66333f561632e2dbb87361/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/9a5f3d485d66333f561632e2dbb87361/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/c4b47ee6155af24ba49b124c011af033/transformed/foundation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/c4b47ee6155af24ba49b124c011af033/transformed/foundation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/ca8435c5ea34377bec69d63e5511761b/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/ca8435c5ea34377bec69d63e5511761b/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/6d4b7b6263658d0d1e49d4814fd0e7c9/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/6d4b7b6263658d0d1e49d4814fd0e7c9/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/92a30a1bbcad9542e5a8f051f811c9f4/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/92a30a1bbcad9542e5a8f051f811c9f4/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/871099fae3b604767a7d1a4c3fe4f61e/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/871099fae3b604767a7d1a4c3fe4f61e/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/2cc1c41b1bf38f7784826c64ac8939ab/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/2cc1c41b1bf38f7784826c64ac8939ab/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/bb0af5510d22da4d78ef822ac1b2de13/transformed/ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/bb0af5510d22da4d78ef822ac1b2de13/transformed/ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/eed8da30c3fe577ccf7e65b381b60a68/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/eed8da30c3fe577ccf7e65b381b60a68/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/dac704980c6c2c69757d9316016378f6/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/dac704980c6c2c69757d9316016378f6/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/0ce2af3aeb2d2a57e4c639738cc0ae2b/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/0ce2af3aeb2d2a57e4c639738cc0ae2b/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/9db1fb9650878819496a35f1f9498d68/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/9db1fb9650878819496a35f1f9498d68/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/d415dc4f06010af6eee836f693f5ae75/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/d415dc4f06010af6eee836f693f5ae75/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/280d2e954813ec387fbfda342a357460/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/280d2e954813ec387fbfda342a357460/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.1.2] /home/tien/.gradle/caches/9.7.0/transforms/d55b28ec3c8fd568be2cebda69236415/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.1.2] /home/tien/.gradle/caches/9.7.0/transforms/d55b28ec3c8fd568be2cebda69236415/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.1.2] /home/tien/.gradle/caches/9.7.0/transforms/1fcfbecae579cdb02e31509e20a56509/transformed/navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.1.2] /home/tien/.gradle/caches/9.7.0/transforms/1fcfbecae579cdb02e31509e20a56509/transformed/navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/fdc27e5f12441ed14094671a967ff1af/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/fdc27e5f12441ed14094671a967ff1af/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/21cf956176231286bbbacd278b32b720/transformed/runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/21cf956176231286bbbacd278b32b720/transformed/runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] /home/tien/.gradle/caches/9.7.0/transforms/edc92271c52c285072de896e61fdb22e/transformed/activity-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] /home/tien/.gradle/caches/9.7.0/transforms/edc92271c52c285072de896e61fdb22e/transformed/activity-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/7ec582990baf5adc168cdd19cf321a93/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/7ec582990baf5adc168cdd19cf321a93/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/43e1ca30daa86298dab03048c9551ad5/transformed/core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/43e1ca30daa86298dab03048c9551ad5/transformed/core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/25bad334f85283eaba0dd0d545cb03fa/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/25bad334f85283eaba0dd0d545cb03fa/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window-core-android:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/520f4f02c14645eaef7e967acd5e100c/transformed/window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/520f4f02c14645eaef7e967acd5e100c/transformed/window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/tien/.gradle/caches/9.7.0/transforms/603e2b03d5d1d86ab48e3224ae17b9e7/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/tien/.gradle/caches/9.7.0/transforms/603e2b03d5d1d86ab48e3224ae17b9e7/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/29ec0ce1d3fa811c3667ec3d1e1ea770/transformed/lifecycle-livedata-core-2.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/29ec0ce1d3fa811c3667ec3d1e1ea770/transformed/lifecycle-livedata-core-2.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/545bb5685ba3909815378edb9a72446e/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/545bb5685ba3909815378edb9a72446e/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/578bd43332a9c65d0b08242690215989/transformed/lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/578bd43332a9c65d0b08242690215989/transformed/lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/b79823afbf052dd3a14068311645924f/transformed/lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/b79823afbf052dd3a14068311645924f/transformed/lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/d4edbbb3ca3df58091d19558dd67ad61/transformed/lifecycle-viewmodel-ktx-2.11.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/d4edbbb3ca3df58091d19558dd67ad61/transformed/lifecycle-viewmodel-ktx-2.11.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/bd258ec454d3169bc2ef0dd1a3cf8140/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/bd258ec454d3169bc2ef0dd1a3cf8140/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/d65e7ab3f5add966fb558e1cf84b4e71/transformed/savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/d65e7ab3f5add966fb558e1cf84b4e71/transformed/savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/f09466f5c6cb1862d25996739d585cfa/transformed/savedstate-ktx-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/f09466f5c6cb1862d25996739d585cfa/transformed/savedstate-ktx-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/7d2f42773a295ef8f2488a5c56981fa0/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/7d2f42773a295ef8f2488a5c56981fa0/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/a89891268ef1be5f3608f93e2d1d22ed/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/a89891268ef1be5f3608f93e2d1d22ed/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/867889ad1558366e02e16d0bd22de22e/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/867889ad1558366e02e16d0bd22de22e/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/066a9b99692c74659d70fdbeca29023b/transformed/lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/066a9b99692c74659d70fdbeca29023b/transformed/lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/6289837c851b3f4d3831594719825c40/transformed/lifecycle-viewmodel-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/6289837c851b3f4d3831594719825c40/transformed/lifecycle-viewmodel-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/86ba2c3a0fc211ce39fe395c9fcea782/transformed/ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/86ba2c3a0fc211ce39fe395c9fcea782/transformed/ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] /home/tien/.gradle/caches/9.7.0/transforms/ca48770baf47feefc81fc4f7ba1d5fdb/transformed/activity-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] /home/tien/.gradle/caches/9.7.0/transforms/ca48770baf47feefc81fc4f7ba1d5fdb/transformed/activity-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] /home/tien/.gradle/caches/9.7.0/transforms/29ea1a01a7bcf23f80cb2818d8c08809/transformed/activity-compose-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] /home/tien/.gradle/caches/9.7.0/transforms/29ea1a01a7bcf23f80cb2818d8c08809/transformed/activity-compose-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/4f7241e61c87beedcc58840fb74a8dd2/transformed/room-ktx-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/4f7241e61c87beedcc58840fb74a8dd2/transformed/room-ktx-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/d997f60192c2f1d5fc9ee4703792b500/transformed/datastore-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/d997f60192c2f1d5fc9ee4703792b500/transformed/datastore-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/8491b4edbe8c1050615fa4ca4376a95a/transformed/datastore-preferences-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/8491b4edbe8c1050615fa4ca4376a95a/transformed/datastore-preferences-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/eb8378fe89e81c3833ace99a1b8ae0a6/transformed/datastore/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/eb8378fe89e81c3833ace99a1b8ae0a6/transformed/datastore/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/c558dae462aaa0060607081bc68f4991/transformed/datastore-preferences/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.3.0] /home/tien/.gradle/caches/9.7.0/transforms/c558dae462aaa0060607081bc68f4991/transformed/datastore-preferences/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/781554241a9d20196de252007f492451/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/781554241a9d20196de252007f492451/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing-android:2.0.1] /home/tien/.gradle/caches/9.7.0/transforms/ddfdf9183e9a3f4e0e5be5db09f6153a/transformed/tracing/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-android:2.0.1] /home/tien/.gradle/caches/9.7.0/transforms/ddfdf9183e9a3f4e0e5be5db09f6153a/transformed/tracing/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/08382a07de1dde495904af06799d2515/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/08382a07de1dde495904af06799d2515/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/f7ee86a81cfeda96342b6b641a6ea1fd/transformed/annotation-experimental-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/f7ee86a81cfeda96342b6b641a6ea1fd/transformed/annotation-experimental-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /home/tien/.gradle/caches/9.7.0/transforms/d7c108aea1525961cab4b053741b414b/transformed/sqlite-framework/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /home/tien/.gradle/caches/9.7.0/transforms/d7c108aea1525961cab4b053741b414b/transformed/sqlite-framework/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /home/tien/.gradle/caches/9.7.0/transforms/60bd421fe9fe610b035ecfb7de8f45dc/transformed/sqlite/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /home/tien/.gradle/caches/9.7.0/transforms/60bd421fe9fe610b035ecfb7de8f45dc/transformed/sqlite/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/tien/.gradle/caches/9.7.0/transforms/0a6d9781257c1f974baef97667b037e7/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/tien/.gradle/caches/9.7.0/transforms/0a6d9781257c1f974baef97667b037e7/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/58edd4b4785a8d6911a88eb31aeccaa8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/tien/.gradle/caches/9.7.0/transforms/58edd4b4785a8d6911a88eb31aeccaa8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/4eb6b9bd4671bef9c154aac2ad73b628/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/4eb6b9bd4671bef9c154aac2ad73b628/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/tien/sudoku-android/app/src/main/AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/d415dc4f06010af6eee836f693f5ae75/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/d415dc4f06010af6eee836f693f5ae75/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/d415dc4f06010af6eee836f693f5ae75/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/781554241a9d20196de252007f492451/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tien/.gradle/caches/9.7.0/transforms/781554241a9d20196de252007f492451/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+permission#dev.tien.sudoku.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+uses-permission#dev.tien.sudoku.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:30:17-78
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:23:9-26:79
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:26:13-76
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:24:13-63
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

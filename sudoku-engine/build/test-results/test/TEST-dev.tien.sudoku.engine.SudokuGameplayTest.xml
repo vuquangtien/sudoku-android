@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.tien.sudoku.engine.SudokuGameplayTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-17T15:14:26.097Z" hostname="debian" time="0.033">
+  <properties/>
+  <testcase name="detectsCurrentBoardThatChangedAnOriginalGiven" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.006"/>
+  <testcase name="refusesToModifyGivenCells" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.001"/>
+  <testcase name="completionRequiresAllValuesToMatchTheUniqueSolution" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.002"/>
+  <testcase name="validPlayerMoveReturnsAnImmutableRuleValidProposal" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.002"/>
+  <testcase name="locallyLegalButWrongValueIsDistinguishedFromRuleConflict" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.002"/>
+  <testcase name="hintUsesKnownSolutionAndPrefersTheRequestedEligibleCell" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.002"/>
+  <testcase name="logicalAdvisorOnlyReturnsDeductionConsistentWithKnownSolution" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.01"/>
+  <testcase name="ruleConflictIsReportedSeparatelyFromSolutionChecking" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.001"/>
+  <testcase name="rejectsValuesOutsideTheBoardDomain" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.001"/>
+  <testcase name="completedBoardHasNoRemainingHint" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.001"/>
+  <testcase name="logicalAdvisorDoesNotClaimDeductionOnRuleConflictingBoard" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.001"/>
+  <testcase name="nakedPairEliminatesOnlyThePairDigitsFromAnotherCellInItsUnit" classname="dev.tien.sudoku.engine.SudokuGameplayTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

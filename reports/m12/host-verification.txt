@@ -1,0 +1,27 @@
+M12 final host-side verification (JDK 25, Gradle 9.7.0; sequential; --no-daemon --max-workers=2)
+
+./gradlew :sudoku-engine:test --no-daemon --max-workers=2
+Exit 0; 51 tests; 0 failed/errors/skipped. Gradle task UP-TO-DATE in this final M12 rerun; earlier M11 final run executed the same source suite.
+
+./gradlew :app:testDebugUnitTest --no-daemon --max-workers=2
+Exit 0; 59 tests; 0 failed/errors/skipped. Gradle task UP-TO-DATE in this final M12 rerun; earlier M11 final run executed the same source suite.
+
+./gradlew :app:assembleDebug --no-daemon --max-workers=2
+Exit 0; candidate APK task UP-TO-DATE.
+
+./gradlew :app:lintDebug --no-daemon --max-workers=2
+Exit 0; 0 errors, 5 warnings, 3 hints; task UP-TO-DATE.
+
+./gradlew :app:assembleDebugAndroidTest --no-daemon --max-workers=2
+Exit 0; instrumentation APK task UP-TO-DATE; 13 @Test methods compile.
+
+./gradlew :app:connectedDebugAndroidTest --no-daemon --max-workers=2
+Exit 1 before Gradle started: could not determine a usable wildcard IP. ADB server separately failed to create its local listener with Operation not permitted. Zero connected tests executed.
+
+APK: app/build/outputs/apk/debug/app-debug.apk
+SHA-256: 47374931b158ca0005efd39839f13d41821ba1451320d310333941b3d118de88
+Size: 14395315 bytes
+Application ID: dev.tien.sudoku
+Signature: Android debug signer; APK Signature Scheme v2 verified.
+
+No device screenshots, runtime logs, Room migration execution, DataStore restart behavior, TalkBack or process-death evidence was obtained by this worker.

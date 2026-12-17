@@ -1,0 +1,10 @@
+M11 checkpoint commit: 1958031a8974f97a994bafe7f17d694f5261da72
+Commit message: Preserve Sudoku M11 progression candidate
+Verified bundle: /var/backups/sudoku-android/sudoku-android-m11-1958031a.bundle
+Verified APK backup: /var/backups/sudoku-android/sudoku-debug-m11-47374931.apk
+Backup checksum manifest: /var/backups/sudoku-android/SHA256SUMS-m11-1958031a
+Checkpoint metadata: /var/backups/sudoku-android/CHECKPOINT_M11_1958031a.txt
+M11 candidate APK: /home/tien/sudoku-android/app/build/outputs/apk/debug/app-debug.apk
+M11 candidate APK SHA-256: 47374931b158ca0005efd39839f13d41821ba1451320d310333941b3d118de88
+Previously approved M06 backup: verified unchanged against /var/backups/sudoku-android/SHA256SUMS
+Runtime: M12_PARTIAL; no connected-device run was possible in the sandbox.

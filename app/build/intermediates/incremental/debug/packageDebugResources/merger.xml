@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/tien/sudoku-android/app/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="/home/tien/sudoku-android/app/src/main/res"><file path="/home/tien/sudoku-android/app/src/main/res/values-night-v27/themes.xml" qualifiers="night-v27"><style name="Theme.Sudoku" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#111318</item>
+        <item name="android:statusBarColor">#111318</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style></file><file path="/home/tien/sudoku-android/app/src/main/res/values/strings.xml" qualifiers=""><string name="app_name">Sudoku</string></file><file path="/home/tien/sudoku-android/app/src/main/res/values/themes.xml" qualifiers=""><style name="Theme.Sudoku" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#F7F8FC</item>
+        <item name="android:statusBarColor">#F7F8FC</item>
+    </style></file><file path="/home/tien/sudoku-android/app/src/main/res/values-night/themes.xml" qualifiers="night-v8"><style name="Theme.Sudoku" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#111318</item>
+        <item name="android:statusBarColor">#111318</item>
+    </style></file><file name="ic_sudoku_app" path="/home/tien/sudoku-android/app/src/main/res/drawable/ic_sudoku_app.xml" qualifiers="" type="drawable"/><file path="/home/tien/sudoku-android/app/src/main/res/values-v27/themes.xml" qualifiers="v27"><style name="Theme.Sudoku" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#F7F8FC</item>
+        <item name="android:statusBarColor">#F7F8FC</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style></file><file name="sudoku_complete" path="/home/tien/sudoku-android/app/src/main/res/raw/sudoku_complete.wav" qualifiers="" type="raw"/><file name="sudoku_correct" path="/home/tien/sudoku-android/app/src/main/res/raw/sudoku_correct.wav" qualifiers="" type="raw"/><file name="sudoku_fail" path="/home/tien/sudoku-android/app/src/main/res/raw/sudoku_fail.wav" qualifiers="" type="raw"/><file name="sudoku_hint" path="/home/tien/sudoku-android/app/src/main/res/raw/sudoku_hint.wav" qualifiers="" type="raw"/><file name="sudoku_incorrect" path="/home/tien/sudoku-android/app/src/main/res/raw/sudoku_incorrect.wav" qualifiers="" type="raw"/><file name="sudoku_note" path="/home/tien/sudoku-android/app/src/main/res/raw/sudoku_note.wav" qualifiers="" type="raw"/><file name="sudoku_tap" path="/home/tien/sudoku-android/app/src/main/res/raw/sudoku_tap.wav" qualifiers="" type="raw"/><file name="sudoku_unit_complete" path="/home/tien/sudoku-android/app/src/main/res/raw/sudoku_unit_complete.wav" qualifiers="" type="raw"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/tien/sudoku-android/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="/home/tien/sudoku-android/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"/><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"/><mergedItems/></merger>

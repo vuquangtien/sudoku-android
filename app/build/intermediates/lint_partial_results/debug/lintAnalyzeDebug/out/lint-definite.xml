@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.3.1" type="incidents">
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 9.7.0 is available: 9.9.4">
+        <fix-replace
+            description="Update to 9.9.4"
+            oldString="9.7.0"
+            replacement="9.9.4"
+            priority="0"/>
+        <location
+            file="$HOME/sudoku-android/gradle/wrapper/gradle-wrapper.properties"
+            line="4"
+            column="17"
+            startOffset="168"
+            endLine="4"
+            endColumn="80"
+            endOffset="231"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 9.3.1 is available: 9.5.3. (There is also a newer version of 9.3.𝑥 available, if upgrading to 9.5.3 is difficult: 9.3.3)">
+        <fix-alternatives>
+            <fix-replace
+                description="Replace with 9.3.3"
+                family="Update versions"
+                robot="true"
+                independent="true"
+                oldString="9.3.1"
+                replacement="9.3.3"
+                priority="0"/>
+            <fix-replace
+                description="Replace with 9.5.3"
+                family="Update versions"
+                oldString="9.3.1"
+                replacement="9.5.3"
+                priority="0"/>
+        </fix-alternatives>
+        <location
+            file="$HOME/sudoku-android/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="14"
+            endOffset="24"/>
+        <map>
+            <entry
+                name="coordinate"
+                string="com.android.application"/>
+            <entry
+                name="revision"
+                string="9.5.3"/>
+        </map>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.compose:compose-bom than 2026.09.00 is available: 2026.12.00">
+        <fix-replace
+            description="Change to 2026.12.00"
+            family="Update versions"
+            oldString="2026.09.00"
+            replacement="2026.12.00"
+            priority="0"/>
+        <location
+            file="$HOME/sudoku-android/gradle/libs.versions.toml"
+            line="4"
+            column="14"
+            startOffset="56"
+            endLine="4"
+            endColumn="26"
+            endOffset="68"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.jvm than 2.4.21 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.4.21"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="$HOME/sudoku-android/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="34"
+            endLine="3"
+            endColumn="18"
+            endOffset="42"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.plugin.compose than 2.4.21 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.4.21"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="$HOME/sudoku-android/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="34"
+            endLine="3"
+            endColumn="18"
+            endOffset="42"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/dev/tien/sudoku/ui/screens/ModeSelectionScreen.kt"
+                startOffset="1881"
+                endOffset="1895"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/dev/tien/sudoku/ui/screens/ModeSelectionScreen.kt"
+            line="47"
+            column="40"
+            startOffset="1881"
+            endLine="47"
+            endColumn="54"
+            endOffset="1895"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/dev/tien/sudoku/ui/screens/ModeSelectionScreen.kt"
+                startOffset="1936"
+                endOffset="1950"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/dev/tien/sudoku/ui/screens/ModeSelectionScreen.kt"
+            line="48"
+            column="36"
+            startOffset="1936"
+            endLine="48"
+            endColumn="50"
+            endOffset="1950"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/dev/tien/sudoku/ui/screens/TrainingTutorialScreen.kt"
+                startOffset="2721"
+                endOffset="2735"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/dev/tien/sudoku/ui/screens/TrainingTutorialScreen.kt"
+            line="62"
+            column="36"
+            startOffset="2721"
+            endLine="62"
+            endColumn="50"
+            endOffset="2735"/>
+    </incident>
+
+</incidents>

@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "dev.tien.sudoku.app-mergeDebugResources-35:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/home/tien/.gradle/caches/9.7.0/transforms/280d2e954813ec387fbfda342a357460/transformed/material3/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2026-12-17T15:21:34.874Z" hostname="debian" time="0.179">
+  <properties/>
+  <testcase name="damagedSnapshotBlocksNewGameUntilExplicitDiscard" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.097"/>
+  <testcase name="initialStateIsIdleAndNewGameGeneratesOffTheUiTransition" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.003"/>
+  <testcase name="continueResumesTheSameSessionAndMonotonicTimerStopsInBackground" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.004"/>
+  <testcase name="replacementInstallRemainsOrderedAfterPreviousSessionCheckpoint" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.005"/>
+  <testcase name="repeatedStartTapDoesNotCreateOverlappingGenerationJobs" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.003"/>
+  <testcase name="replacingAnUnfinishedGameRequiresConfirmationAndCancellationPreservesIt" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.003"/>
+  <testcase name="restoredSessionLoadsPausedAndKeepsElapsedBoardAndNotes" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.001"/>
+  <testcase name="generatedDifficultyMismatchIsRejectedRatherThanSilentlySubstituted" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.002"/>
+  <testcase name="survivalFailureIsRecordedOnceAndStopsGameplay" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.004"/>
+  <testcase name="completionStaysBehindPendingSnapshotAndCannotBeDropped" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.007"/>
+  <testcase name="completionEmitsOneResultEffectAndLocksGameplay" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.005"/>
+  <testcase name="dailyModeUsesDateSeedAndPersistsModeInCreatedSession" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.002"/>
+  <testcase name="resultNavigationWaitsForIdempotentCompletionPersistence" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.006"/>
+  <testcase name="leavingDuringQueuedGenerationCancelsItAndItsResultCannotBecomeCurrent" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.001"/>
+  <testcase name="cancellingReplacementGenerationRestoresPreviousSessionInMemory" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.003"/>
+  <testcase name="slowStorageCoalescesRapidMutationsAndCommitsTheLatestFullSnapshot" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.012"/>
+  <testcase name="newGameAndEachMutationArePersistedInOrder" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.003"/>
+  <testcase name="failedReplacementGenerationKeepsThePreviousSessionAvailable" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.002"/>
+  <testcase name="generationFailureIsVisibleAndRetryStartsASecondBoundedRequest" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.002"/>
+  <testcase name="databaseWriteFailureRemainsVisibleUntilLatestStateRetrySucceeds" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.003"/>
+  <testcase name="boundedQueueReportsPressureAndRetryPersistsCurrentReplacement" classname="dev.tien.sudoku.ui.viewmodel.GameViewModelTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

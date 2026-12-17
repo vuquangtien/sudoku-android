@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "dev.tien.sudoku.app-debug-37:/raw_sudoku_unit_complete.wav.flat",
+        "source": "dev.tien.sudoku.app-main-39:/raw/sudoku_unit_complete.wav"
+    },
+    {
+        "merged": "/home/tien/.gradle/daemon/9.7.0/dev.tien.sudoku.app-debug-37:/drawable_ic_sudoku_app.xml.flat",
+        "source": "/home/tien/.gradle/daemon/9.7.0/dev.tien.sudoku.app-main-39:/drawable/ic_sudoku_app.xml"
+    },
+    {
+        "merged": "dev.tien.sudoku.app-debug-37:/raw_sudoku_fail.wav.flat",
+        "source": "dev.tien.sudoku.app-main-39:/raw/sudoku_fail.wav"
+    },
+    {
+        "merged": "dev.tien.sudoku.app-debug-37:/raw_sudoku_tap.wav.flat",
+        "source": "dev.tien.sudoku.app-main-39:/raw/sudoku_tap.wav"
+    },
+    {
+        "merged": "dev.tien.sudoku.app-debug-37:/raw_sudoku_complete.wav.flat",
+        "source": "dev.tien.sudoku.app-main-39:/raw/sudoku_complete.wav"
+    },
+    {
+        "merged": "dev.tien.sudoku.app-debug-37:/raw_sudoku_note.wav.flat",
+        "source": "dev.tien.sudoku.app-main-39:/raw/sudoku_note.wav"
+    },
+    {
+        "merged": "dev.tien.sudoku.app-debug-37:/raw_sudoku_incorrect.wav.flat",
+        "source": "dev.tien.sudoku.app-main-39:/raw/sudoku_incorrect.wav"
+    },
+    {
+        "merged": "dev.tien.sudoku.app-debug-37:/raw_sudoku_hint.wav.flat",
+        "source": "dev.tien.sudoku.app-main-39:/raw/sudoku_hint.wav"
+    },
+    {
+        "merged": "dev.tien.sudoku.app-debug-37:/raw_sudoku_correct.wav.flat",
+        "source": "dev.tien.sudoku.app-main-39:/raw/sudoku_correct.wav"
+    }
+]

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.tien.sudoku.engine.SudokuSolverTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-17T15:14:26.270Z" hostname="debian" time="0.006">
+  <properties/>
+  <testcase name="solvesKnownUniquePuzzleAndPreservesEveryGiven" classname="dev.tien.sudoku.engine.SudokuSolverTest" time="0.001"/>
+  <testcase name="reportsLocallyValidUnsolvablePuzzleAsZeroSolutions" classname="dev.tien.sudoku.engine.SudokuSolverTest" time="0.001"/>
+  <testcase name="seededSearchIsReproducibleAndDoesNotChangeCallerBoard" classname="dev.tien.sudoku.engine.SudokuSolverTest" time="0.0"/>
+  <testcase name="countsKnownPuzzleAsUniqueAfterExhaustingSearch" classname="dev.tien.sudoku.engine.SudokuSolverTest" time="0.001"/>
+  <testcase name="rejectsInvalidCompletedBoardBeforeSearch" classname="dev.tien.sudoku.engine.SudokuSolverTest" time="0.001"/>
+  <testcase name="countsMultipleSolutionsAndStopsAtTwo" classname="dev.tien.sudoku.engine.SudokuSolverTest" time="0.0"/>
+  <testcase name="requiresPositiveSolutionLimitAndSearchBudget" classname="dev.tien.sudoku.engine.SudokuSolverTest" time="0.001"/>
+  <testcase name="cancellationIsObservedBeforeSearchMutatesAnything" classname="dev.tien.sudoku.engine.SudokuSolverTest" time="0.001"/>
+  <testcase name="alreadyCompletedBoardHasExactlyOneSolution" classname="dev.tien.sudoku.engine.SudokuSolverTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

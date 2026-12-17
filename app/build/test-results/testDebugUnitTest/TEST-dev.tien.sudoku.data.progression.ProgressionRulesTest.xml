@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.tien.sudoku.data.progression.ProgressionRulesTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T15:21:34.797Z" hostname="debian" time="0.017">
+  <properties/>
+  <testcase name="achievementCatalogHasSeventeenRealConditionsAndDoesNotInventLegacyUnlocks" classname="dev.tien.sudoku.data.progression.ProgressionRulesTest" time="0.007"/>
+  <testcase name="dailyStreakUsesDistinctUtcDatesAndResetsAfterTwoMissingDays" classname="dev.tien.sudoku.data.progression.ProgressionRulesTest" time="0.008"/>
+  <testcase name="levelThresholdsAreMonotonicAndExposeWithinLevelProgress" classname="dev.tien.sudoku.data.progression.ProgressionRulesTest" time="0.001"/>
+  <testcase name="xpFormulaUsesDifficultyModeAndOnlyAwardsDailyBonusOnce" classname="dev.tien.sudoku.data.progression.ProgressionRulesTest" time="0.0"/>
+  <testcase name="modeAndTrainingAchievementsUseRecordedEvidenceOnly" classname="dev.tien.sudoku.data.progression.ProgressionRulesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

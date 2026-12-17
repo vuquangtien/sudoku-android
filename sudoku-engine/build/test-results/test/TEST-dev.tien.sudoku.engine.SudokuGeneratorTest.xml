@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.tien.sudoku.engine.SudokuGeneratorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-17T15:14:26.133Z" hostname="debian" time="0.129">
+  <properties/>
+  <testcase name="generatedDifficultyLevelsMatchTheirDocumentedSearchProfiles" classname="dev.tien.sudoku.engine.SudokuGeneratorTest" time="0.119"/>
+  <testcase name="reportsBoundedDifficultyFailureWithoutReturningAnUnratedPuzzle" classname="dev.tien.sudoku.engine.SudokuGeneratorTest" time="0.001"/>
+  <testcase name="rootSeedAndAttemptIndexDoNotCollapseToTheSameSeedStream" classname="dev.tien.sudoku.engine.SudokuGeneratorTest" time="0.001"/>
+  <testcase name="sameSeedAndConfigurationReproducePuzzleAndSolution" classname="dev.tien.sudoku.engine.SudokuGeneratorTest" time="0.003"/>
+  <testcase name="generatedEasyPuzzleHasMatchingSolutionAndExactlyOneSolution" classname="dev.tien.sudoku.engine.SudokuGeneratorTest" time="0.001"/>
+  <testcase name="differentSeedsProduceDifferentPuzzleBoards" classname="dev.tien.sudoku.engine.SudokuGeneratorTest" time="0.003"/>
+  <testcase name="ratingLabelsFollowTheDocumentedSolverProfileRules" classname="dev.tien.sudoku.engine.SudokuGeneratorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

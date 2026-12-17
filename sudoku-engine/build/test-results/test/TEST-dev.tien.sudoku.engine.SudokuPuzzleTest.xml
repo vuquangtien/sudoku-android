@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.tien.sudoku.engine.SudokuPuzzleTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-17T15:14:26.263Z" hostname="debian" time="0.006">
+  <properties/>
+  <testcase name="rejectsConflictingGivensBeforeSearching" classname="dev.tien.sudoku.engine.SudokuPuzzleTest" time="0.001"/>
+  <testcase name="createsOnlyAConsistentUniquePuzzle" classname="dev.tien.sudoku.engine.SudokuPuzzleTest" time="0.0"/>
+  <testcase name="rejectsAValidSolutionBoardThatIsIncomplete" classname="dev.tien.sudoku.engine.SudokuPuzzleTest" time="0.0"/>
+  <testcase name="distinguishesUnverifiedUniquenessFromAnActuallyNonUniquePuzzle" classname="dev.tien.sudoku.engine.SudokuPuzzleTest" time="0.001"/>
+  <testcase name="rejectsPuzzleGivensThatDisagreeWithTheProvidedSolution" classname="dev.tien.sudoku.engine.SudokuPuzzleTest" time="0.001"/>
+  <testcase name="refusesAnIncorrectDifficultyLabel" classname="dev.tien.sudoku.engine.SudokuPuzzleTest" time="0.0"/>
+  <testcase name="refusesToLabelAnEmptyGridAsAUniquePuzzle" classname="dev.tien.sudoku.engine.SudokuPuzzleTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,166 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="dev.tien.sudoku"
+4    android:versionCode="1"
+5    android:versionName="0.1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="37" />
+9-->INJECTED
+10
+11    <permission
+11-->[androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+12        android:name="dev.tien.sudoku.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="dev.tien.sudoku.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:2:5-17:19
+18        android:name="dev.tien.sudoku.SudokuApplication"
+18-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:3:9-42
+19        android:allowBackup="true"
+19-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:4:9-35
+20        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+20-->[androidx.core:core:1.18.0] /home/tien/.gradle/caches/9.7.0/transforms/2b5e9947a6f601561c304b545ca4a818/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+21        android:debuggable="true"
+22        android:extractNativeLibs="false"
+22-->INJECTED
+23        android:icon="@drawable/ic_sudoku_app"
+23-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:5:9-47
+24        android:label="@string/app_name"
+24-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:6:9-41
+25        android:supportsRtl="true"
+25-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:7:9-35
+26        android:theme="@style/Theme.Sudoku" >
+26-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:8:9-44
+27        <activity
+27-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:9:9-16:20
+28            android:name="dev.tien.sudoku.MainActivity"
+28-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:10:13-41
+29            android:exported="true" >
+29-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:11:13-36
+30            <intent-filter>
+30-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:12:13-15:29
+31                <action android:name="android.intent.action.MAIN" />
+31-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:13:17-69
+31-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:13:25-66
+32
+33                <category android:name="android.intent.category.LAUNCHER" />
+33-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:14:17-77
+33-->/home/tien/sudoku-android/app/src/main/AndroidManifest.xml:14:27-74
+34            </intent-filter>
+35        </activity>
+36        <activity
+36-->[androidx.compose.ui:ui-tooling-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/d415dc4f06010af6eee836f693f5ae75/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+37            android:name="androidx.compose.ui.tooling.PreviewActivity"
+37-->[androidx.compose.ui:ui-tooling-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/d415dc4f06010af6eee836f693f5ae75/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+38            android:exported="true" />
+38-->[androidx.compose.ui:ui-tooling-android:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/d415dc4f06010af6eee836f693f5ae75/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+39
+40        <uses-library
+40-->[androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+41            android:name="androidx.window.extensions"
+41-->[androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+42            android:required="false" />
+42-->[androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+43        <uses-library
+43-->[androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+44            android:name="androidx.window.sidecar"
+44-->[androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+45            android:required="false" />
+45-->[androidx.window:window:1.5.0] /home/tien/.gradle/caches/9.7.0/transforms/bd73a122d489d2e7726723275f9ac2d5/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+46
+47        <provider
+47-->[androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+48            android:name="androidx.startup.InitializationProvider"
+48-->[androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+49            android:authorities="dev.tien.sudoku.androidx-startup"
+49-->[androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+50            android:exported="false" >
+50-->[androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+51            <meta-data
+51-->[androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+52                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+52-->[androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+53                android:value="androidx.startup" />
+53-->[androidx.emoji2:emoji2:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/62dee1469c0e61baef8b241d8e4fd099/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+54            <meta-data
+54-->[androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:29:13-31:52
+55                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+55-->[androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:30:17-78
+56                android:value="androidx.startup" />
+56-->[androidx.lifecycle:lifecycle-process:2.11.1] /home/tien/.gradle/caches/9.7.0/transforms/8e1fa86741683d96d3186b4619fc329a/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:31:17-49
+57            <meta-data
+57-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+58                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+58-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+59                android:value="androidx.startup" />
+59-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+60        </provider>
+61
+62        <activity
+62-->[androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:23:9-26:79
+63            android:name="androidx.activity.ComponentActivity"
+63-->[androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:24:13-63
+64            android:exported="true"
+64-->[androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:25:13-36
+65            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+65-->[androidx.compose.ui:ui-test-manifest:1.12.1] /home/tien/.gradle/caches/9.7.0/transforms/56bf73a283a2856af3ac698a21c083ab/transformed/ui-test-manifest-1.12.1/AndroidManifest.xml:26:13-76
+66
+67        <service
+67-->[androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+68            android:name="androidx.room.MultiInstanceInvalidationService"
+68-->[androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:25:13-74
+69            android:directBootAware="true"
+69-->[androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:26:13-43
+70            android:exported="false" />
+70-->[androidx.room:room-runtime-android:2.8.5] /home/tien/.gradle/caches/9.7.0/transforms/c6918c03ba1284bafd3c2a3f0b5fc5bf/transformed/room-runtime/AndroidManifest.xml:27:13-37
+71
+72        <receiver
+72-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+73            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+73-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+74            android:directBootAware="false"
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+75            android:enabled="true"
+75-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+76            android:exported="true"
+76-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+77            android:permission="android.permission.DUMP" >
+77-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+78            <intent-filter>
+78-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+79                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+80            </intent-filter>
+81            <intent-filter>
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+82                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+82-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+82-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+83            </intent-filter>
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+85                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+86            </intent-filter>
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+88                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/tien/.gradle/caches/9.7.0/transforms/ab100276b52550857cae903dc714e5d3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+89            </intent-filter>
+90        </receiver>
+91    </application>
+92
+93</manifest>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.tien.sudoku.ui.viewmodel.InsightsViewModelsTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-17T15:21:35.055Z" hostname="debian" time="0.03">
+  <properties/>
+  <testcase name="historyFailureIsVisibleAndRetryResubscribes" classname="dev.tien.sudoku.ui.viewmodel.InsightsViewModelsTest" time="0.016"/>
+  <testcase name="statisticsViewModelObservesUpdatedAggregates" classname="dev.tien.sudoku.ui.viewmodel.InsightsViewModelsTest" time="0.003"/>
+  <testcase name="historyFiltersByModeAndCanSortOldestFirst" classname="dev.tien.sudoku.ui.viewmodel.InsightsViewModelsTest" time="0.003"/>
+  <testcase name="historyReflectsRepositoryUpdatesAndDifficultyFilter" classname="dev.tien.sudoku.ui.viewmodel.InsightsViewModelsTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

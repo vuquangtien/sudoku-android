@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.tien.sudoku.engine.BoardValidationTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-17T15:14:26.050Z" hostname="debian" time="0.033">
+  <properties/>
+  <testcase name="acceptsKnownPartialBoardAndFindsExpectedCandidates" classname="dev.tien.sudoku.engine.BoardValidationTest" time="0.022"/>
+  <testcase name="rejectsDigitsOutsideZeroThroughNine" classname="dev.tien.sudoku.engine.BoardValidationTest" time="0.0"/>
+  <testcase name="candidateSetsDoNotShareMutableBoardState" classname="dev.tien.sudoku.engine.BoardValidationTest" time="0.0"/>
+  <testcase name="recognizesACompleteValidSolution" classname="dev.tien.sudoku.engine.BoardValidationTest" time="0.0"/>
+  <testcase name="identifiesDuplicateRowColumnAndRegionValues" classname="dev.tien.sudoku.engine.BoardValidationTest" time="0.001"/>
+  <testcase name="rejectsIncorrectCellRowAndColumnDimensions" classname="dev.tien.sudoku.engine.BoardValidationTest" time="0.001"/>
+  <testcase name="conflictCellsIdentifyEveryDuplicatePosition" classname="dev.tien.sudoku.engine.BoardValidationTest" time="0.001"/>
+  <testcase name="copiesInputArraysAndReturnsDefensiveValueCopies" classname="dev.tien.sudoku.engine.BoardValidationTest" time="0.0"/>
+  <testcase name="emptyBoardIsValidIncompleteWithEveryCandidate" classname="dev.tien.sudoku.engine.BoardValidationTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,8 @@
+dev.tien.sudoku.app-pngs-0 /home/tien/sudoku-android/app/build/generated/res/pngs/debug
+dev.tien.sudoku.app-updated_navigation_xml-1 /home/tien/sudoku-android/app/build/generated/updated_navigation_xml/debug
+dev.tien.sudoku.app-packageDebugResources-2 /home/tien/sudoku-android/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+dev.tien.sudoku.app-packageDebugResources-3 /home/tien/sudoku-android/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+dev.tien.sudoku.app-debug-4 /home/tien/sudoku-android/app/build/intermediates/merged_res/debug/mergeDebugResources
+dev.tien.sudoku.app-debug-5 /home/tien/sudoku-android/app/src/debug/res
+dev.tien.sudoku.app-main-6 /home/tien/sudoku-android/app/src/main/res
+gradleHome-0 /home/tien/.gradle

@@ -1,0 +1,12 @@
+dev.tien.sudoku
+drawable ic_sudoku_app
+raw sudoku_complete
+raw sudoku_correct
+raw sudoku_fail
+raw sudoku_hint
+raw sudoku_incorrect
+raw sudoku_note
+raw sudoku_tap
+raw sudoku_unit_complete
+string app_name
+style Theme_Sudoku

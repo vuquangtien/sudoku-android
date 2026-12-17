@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.3.1" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="dev.tien.sudoku.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="drawable[ic_sudoku_app(U)],raw[sudoku_complete(U),sudoku_correct(U),sudoku_fail(U),sudoku_hint(U),sudoku_incorrect(U),sudoku_note(U),sudoku_tap(U),sudoku_unit_complete(U)],string[app_name(U)],style[Theme_Sudoku(U)];;;;"/>
+    </map>
+
+</incidents>
